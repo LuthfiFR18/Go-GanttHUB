@@ -1,0 +1,87 @@
+:root {
+  color: #1f2937;
+  background: #f5f7fb;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+.login-page { align-items: center; display: grid; gap: 48px; grid-template-columns: minmax(0, 1.2fr) minmax(320px, .8fr); margin: 0 auto; max-width: 1080px; min-height: 100vh; padding: 32px; }
+.landing h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+.landing p { color: #64748b; font-size: 1.1rem; max-width: 36rem; }
+.login-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; box-shadow: 0 14px 30px rgb(15 23 42 / .08); display: flex; flex-direction: column; gap: 12px; padding: 28px; }
+.login-card h2 { margin: 0 0 8px; }
+.login-card label { display: flex; flex-direction: column; font-size: .875rem; font-weight: 600; gap: 8px; }
+.login-card input { border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; padding: 10px 12px; }
+
+.page { margin: 0 auto; max-width: 1440px; min-height: 100vh; padding: 32px 48px 48px; }
+.app-header { align-items: flex-start; display: flex; justify-content: space-between; margin-bottom: 20px; }
+.header-content { min-width: 0; }
+.eyebrow { color: #2563eb; font-size: .75rem; font-weight: 700; letter-spacing: .12em; margin: 0 0 8px; }
+h1 { font-size: 2rem; margin: 0; }
+.cover-uploader { align-items: center; display: flex; flex-direction: column; gap: 8px; }
+.cover-preview { align-items: center; background: #e2e8f0; border: 1px solid #cbd5e1; border-radius: 10px; color: #64748b; display: flex; font-size: .75rem; height: 132px; justify-content: center; overflow: hidden; width: 208px; }
+.cover-preview img { height: 100%; object-fit: cover; width: 100%; }
+.upload-cover-button { background: #fff; border: 1px solid #cbd5e1; border-radius: 7px; color: #1e40af; cursor: pointer; font-size: .8rem; font-weight: 600; padding: 7px 10px; }
+.upload-cover-button:has(input:disabled) { cursor: not-allowed; opacity: .55; }
+.upload-cover-button input { display: none; }
+.account-actions { display: flex; gap: 8px; }
+.register-button { background: #eff6ff; border: 1px solid #93c5fd; border-radius: 7px; color: #1d4ed8; cursor: pointer; font: inherit; font-size: .8rem; font-weight: 600; padding: 7px 10px; }
+.logout-button { background: #fef2f2; border: 1px solid #fca5a5; border-radius: 7px; color: #b91c1c; cursor: pointer; font: inherit; font-size: .8rem; font-weight: 600; padding: 7px 10px; }
+.toolbar { align-items: center; display: flex; gap: 12px; margin-top: 20px; }
+.toolbar label { font-weight: 600; }
+.edit-hint { color: #64748b; font-size: .875rem; }
+select { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; min-width: 280px; padding: 10px 12px; }
+.gantt-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; padding: 16px; }
+.gantt-actions { align-items: center; border-bottom: 1px solid #e2e8f0; color: #475569; display: flex; font-size: .875rem; font-weight: 600; justify-content: space-between; min-height: 44px; padding: 0 4px 12px; }
+.gantt-controls { align-items: center; display: flex; gap: 12px; }
+.add-task-button { align-items: center; background: #2563eb; border: 0; border-radius: 7px; color: #fff; cursor: pointer; display: inline-flex; font-size: 1.4rem; height: 32px; justify-content: center; line-height: 1; width: 32px; }
+.add-task-button:hover { background: #1d4ed8; }
+.date-filter { align-items: center; display: flex; gap: 7px; }
+.date-filter label { color: #475569; font-size: .8rem; }
+.date-filter input { background: #fff; border: 1px solid #cbd5e1; border-radius: 7px; color: #334155; font: inherit; font-size: .8rem; padding: 7px 8px; }
+.clear-filter-button { background: #fff; border: 1px solid #cbd5e1; border-radius: 7px; color: #475569; cursor: pointer; font: inherit; font-size: .75rem; font-weight: 600; padding: 7px 9px; }
+.clear-filter-button:hover { background: #f8fafc; }
+.filter-result { color: #64748b; font-size: .8rem; font-weight: 500; }
+.gantt-viewport { height: 600px; touch-action: pan-y; width: 100%; }
+.gantt-viewport.is-panning { cursor: grabbing; user-select: none; }
+.gantt-viewport .wx-gantt { scrollbar-width: none; }
+.gantt-viewport .wx-gantt::-webkit-scrollbar { display: none; }
+.gantt-viewport .wx-theme { height: 100%; }
+.empty, .error { color: #64748b; padding: 16px; }
+.error { color: #b91c1c; }
+.task-form { display: flex; flex-direction: column; gap: 8px; }
+.task-form label { font-size: .875rem; font-weight: 600; }
+.task-form input, .task-form select { min-width: 0; width: 100%; }
+.task-form input { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; padding: 10px 12px; }
+.date-fields { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; margin-top: 8px; }
+.date-fields label { display: flex; flex-direction: column; gap: 8px; }
+.parent-note { background: #eff6ff; border-radius: 8px; color: #1e40af; margin: 0; padding: 10px 12px; }
+.parent-checkbox { align-items: center; display: flex; gap: 8px; margin-top: 8px; }
+.parent-checkbox input { height: 16px; min-width: 0; width: 16px; }
+.child-button { align-self: flex-start; background: #eff6ff; border: 1px solid #93c5fd; border-radius: 8px; color: #1d4ed8; cursor: pointer; font: inherit; font-weight: 600; margin-top: 4px; padding: 10px 16px; }
+.save-button { align-self: flex-start; background: #2563eb; border: 0; border-radius: 8px; color: #fff; cursor: pointer; font: inherit; font-weight: 600; margin-top: 12px; padding: 10px 16px; }
+.save-button:disabled, .task-form input:disabled { cursor: not-allowed; opacity: .55; }
+.modal-backdrop { align-items: center; background: rgb(15 23 42 / .55); display: flex; inset: 0; justify-content: center; padding: 24px; position: fixed; z-index: 10; }
+.task-modal { background: #fff; border-radius: 12px; box-shadow: 0 20px 40px rgb(15 23 42 / .3); max-width: 560px; padding: 24px; width: 100%; }
+.modal-header { align-items: flex-start; display: flex; justify-content: space-between; margin-bottom: 20px; }
+.modal-header h2 { font-size: 1.25rem; margin: 0; }
+.close-button { background: transparent; border: 0; border-radius: 6px; color: #475569; cursor: pointer; font-size: 1.8rem; line-height: 1; padding: 2px 8px; }
+.close-button:hover { background: #f1f5f9; }
+
+@media (max-width: 640px) {
+  .page { padding: 24px 16px; }
+  .login-page { grid-template-columns: 1fr; padding: 24px; }
+  .app-header { align-items: center; }
+  .cover-preview { height: 96px; width: 144px; }
+  .toolbar { align-items: stretch; flex-direction: column; }
+  .gantt-actions, .gantt-controls, .date-filter { align-items: flex-start; flex-direction: column; }
+  .gantt-controls { width: 100%; }
+  .date-filter { gap: 6px; }
+  .date-filter input { width: 100%; }
+  .filter-result { display: none; }
+  select { min-width: 0; }
+  .task-modal { padding: 16px; }
+  .date-fields { grid-template-columns: 1fr; }
+}

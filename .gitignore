@@ -1,0 +1,31 @@
+# Go build outputs and coverage
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Environment files and local configuration
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local database/data directories
+data/
+mysql-data/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
